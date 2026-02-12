@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A romantic Valentine's Day celebration - Our Love Story"
+    />
+    <title>Happy Valentine's Day ❤️ | Our Love Story</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-heart">
+        <span>💝</span>
+        <p>Loading our love story...</p>
+      </div>
+    </div>
+
+    <!-- Cursor Trail -->
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Music Control Button -->
+    <button class="music-control" id="musicControl" aria-label="Toggle Music">
+      <span class="music-icon">🎵</span>
+      <span class="music-status">Play</span>
+    </button>
+    <audio id="bgMusic" loop>
+      <!-- Add your romantic music file here -->
+      <source src="assets/romantic-music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- ==================== LANDING SECTION ==================== -->
+    <section class="landing" id="landing">
+      <div class="landing-particles" id="landingParticles"></div>
+      <div class="landing-content">
+        <div class="title-reveal">
+          <h1 class="main-title">Happy Valentine's Day ❤️</h1>
+        </div>
+        <p class="subtitle">
+          Every love story is beautiful, but ours is my favorite
+        </p>
+        <button class="enter-btn" id="enterBtn">
+          <span>Enter Our Love Story</span>
+          <span class="btn-heart">💕</span>
+        </button>
+      </div>
+      <div class="scroll-indicator">
+        <span>↓</span>
+      </div>
+    </section>
+
+    <!-- ==================== LOVE STORY TIMELINE ==================== -->
+    <section class="timeline-section has-sparkles" id="timeline">
+      <canvas class="section-sparkle-canvas"></canvas>
+      <h2 class="section-title">Our Love Story 💝</h2>
+      <div class="timeline">
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-marker">�</div>
+          <div class="timeline-content">
+            <span class="timeline-date">August 2024</span>
+            <h3>Our First Conversation</h3>
+            <p>
+              A simple swipe, a nervous "hi," and suddenly the screen lit up
+              with something real. From that very first chat, I knew you were
+              different — someone worth knowing, worth keeping.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-marker">💗</div>
+          <div class="timeline-content">
+            <span class="timeline-date">September 2024</span>
+            <h3>Our First Date</h3>
+            <p>
+              Butterflies, nervous smiles, and conversations that felt like they
+              could go on forever. The moment I saw you in person, every chat
+              message came to life. That day, I knew this was the beginning of
+              something beautiful.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-marker">🎂</div>
+          <div class="timeline-content">
+            <span class="timeline-date">December 2024</span>
+            <h3>Your Special Day — Happy Birthday!</h3>
+            <p>
+              Celebrating you felt like the most natural thing in the world.
+              Your smile as you blew out the candles made my heart skip a beat.
+              Making your day special was all I wanted — because you deserve the
+              world and more.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-marker">�</div>
+          <div class="timeline-content">
+            <span class="timeline-date">February 2025</span>
+            <h3>Our First Valentine's Day</h3>
+            <p>
+              From a dating app to celebrating love together — what a journey
+              it's been! Every moment with you has been a gift. Today and
+              forever, I choose you. Happy Valentine's Day, my love.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MEMORY GALLERY ==================== -->
+    <section class="gallery-section" id="gallery">
+      <div class="floating-orbs" id="galleryOrbs"></div>
+      <h2 class="section-title">Our Precious Memories 📸</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-caption="Our first date together ❤️">
+          <img src="assets/1st date.jpg" alt="Our first date together" />
+          <div class="gallery-caption">
+            <span>Our first date together ❤️</span>
+          </div>
+          <div class="heart-overlay">💕</div>
+        </div>
+        <div class="gallery-item" data-caption="New Year's celebration 🎉">
+          <img src="assets/1st jan.jpg" alt="1st January celebration" />
+          <div class="gallery-caption">
+            <span>New Year's celebration 🎉</span>
+          </div>
+          <div class="heart-overlay">💕</div>
+        </div>
+        <div class="gallery-item" data-caption="Our first Pujo together 🌸">
+          <img src="assets/1st pujo.jpg" alt="First Pujo together" />
+          <div class="gallery-caption">
+            <span>Our first Pujo together 🌸</span>
+          </div>
+          <div class="heart-overlay">💕</div>
+        </div>
+        <div class="gallery-item" data-caption="Café date vibes ☕">
+          <img src="assets/cafe date.jpg" alt="Cafe date together" />
+          <div class="gallery-caption"><span>Café date vibes ☕</span></div>
+          <div class="heart-overlay">💕</div>
+        </div>
+        <div class="gallery-item" data-caption="Saraswati Pujo memories 🙏">
+          <img
+            src="assets/saraswati pujo.jpg"
+            alt="Saraswati Pujo celebration"
+          />
+          <div class="gallery-caption">
+            <span>Saraswati Pujo memories 🙏</span>
+          </div>
+          <div class="heart-overlay">💕</div>
+        </div>
+        <div class="gallery-item" data-caption="Forever and always 💝">
+          <img src="assets/forever.jpg" alt="Forever together" />
+          <div class="gallery-caption"><span>Forever and always 💝</span></div>
+          <div class="heart-overlay">💕</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <img class="modal-image" id="modalImage" src="" alt="Memory" />
+      <p class="modal-caption" id="modalCaption"></p>
+    </div>
+
+    <!-- ==================== LOVE LETTER SECTION ==================== -->
+    <section class="letter-section has-sparkles" id="letter">
+      <canvas class="section-sparkle-canvas"></canvas>
+      <h2 class="section-title">A Letter From My Heart 💌</h2>
+      <div class="envelope-container">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <span class="envelope-seal">💕</span>
+            <p>Click to Open</p>
+          </div>
+        </div>
+        <div class="letter-paper" id="letterPaper">
+          <div class="letter-content">
+            <p class="letter-line">My Dearest Love,</p>
+            <p class="letter-line">
+              From the moment you walked into my life, everything changed. You
+              painted my world with colors I never knew existed.
+            </p>
+            <p class="letter-line">
+              Every smile you share, every laugh we have together, every moment
+              by your side feels like a beautiful dream I never want to wake up
+              from.
+            </p>
+            <p class="letter-line">
+              You are not just my love, you are my best friend, my confidant, my
+              home. With you, I have found a love that feels like magic.
+            </p>
+            <p class="letter-line">
+              Thank you for choosing me, for loving me, for being mine. I
+              promise to cherish you today, tomorrow, and for all the days of my
+              life.
+            </p>
+            <p class="letter-line">
+              Happy Valentine's Day, my forever love. ❤️
+            </p>
+            <p class="letter-signature">
+              Forever Yours,<br />With All My Love 💕
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SURPRISE QUESTION SECTION ==================== -->
+    <section class="question-section" id="question">
+      <div class="floating-orbs" id="floatingOrbs"></div>
+      <div class="question-container" id="questionContainer">
+        <h2 class="question-title">Will you be my Valentine forever? ❤️</h2>
+        <div class="question-buttons" id="questionButtons">
+          <button class="yes-btn" id="yesBtn">YES 💖</button>
+          <button class="no-btn" id="noBtn">NO 😢</button>
+        </div>
+      </div>
+      <div class="celebration-message" id="celebrationMessage">
+        <h2>You just made my life magical ❤️</h2>
+        <p>I love you more than words can express 💕</p>
+        <div class="celebration-image">
+          <span class="big-heart">💖</span>
+        </div>
+      </div>
+      <!-- Celebration Effects Container -->
+      <div class="celebration-effects" id="celebrationEffects"></div>
+    </section>
+
+    <!-- ==================== FINAL SECTION ==================== -->
+    <section class="final-section has-sparkles" id="final">
+      <canvas class="section-sparkle-canvas"></canvas>
+      <div class="final-content">
+        <div class="quote-container">
+          <p class="romantic-quote">
+            "In all the world, there is no heart for me like yours. In all the
+            world, there is no love for you like mine."
+          </p>
+          <span class="quote-author">— Maya Angelou</span>
+        </div>
+        <div class="day-counter" id="dayCounter">
+          <p>Days of loving you: <span id="daysCount">0</span> ❤️</p>
+        </div>
+        <div class="signature">
+          <p>Forever Yours ❤️</p>
+          <p class="signature-names">With Love</p>
+        </div>
+      </div>
+      <div class="final-hearts"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
